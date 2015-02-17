@@ -1,4 +1,3 @@
-Reimu
 * Power: B
 * Speed: B
 * Jump: B
