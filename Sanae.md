@@ -15,10 +15,9 @@ Icon: A stylized gust of wind
 -Sanae is lifted up into the sky by a small gust of wind. Characters hit by this wind are sent flying as well.
 
 **Down Special: Fortune Bomb**
--Sanae throws a packet that has four different effects.  
-⦁	A weak explosion that occurs 50% of the time.
-⦁	A larger explosion that happens 30% of the time. 
-⦁	A slightly powerful dark explosion that happens 15% of the time.  
-⦁	A powerful explosion that can KO at low percentages happening only 5% of the time.
+* A weak explosion that occurs 50% of the time.
+* A larger explosion that happens 30% of the time. 
+* A slightly powerful dark explosion that happens 15% of the time.  
+* A powerful explosion that can KO at low percentages happening only 5% of the time.
 
 **Final Word: Miracle Barrage**
