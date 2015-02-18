@@ -10,6 +10,7 @@ Characters
 * [Wriggle Nightbug](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle)
 * [Kochiya Sanae](https://github.com/james7132/GensoSmashRoyale/wiki/Kochiya-Sanae)
 * [Kawashiro Nitori](https://github.com/james7132/GensoSmashRoyale/wiki/Kawashiro-Nitori)
+* [Konpaku Youmu](https://github.com/james7132/GensoSmashRoyale/wiki/Konpaku-Youmu)
 
 Design Ideas
 ------------
