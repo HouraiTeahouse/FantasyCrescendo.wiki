@@ -4,8 +4,10 @@ Welcome to the GensoSmashRoyale wiki!
 
 Characters
 ---------
-* [**Reimu**](https://github.com/james7132/GensoSmashRoyale/wiki/Reimu)
-* [**Marisa**](https://github.com/james7132/GensoSmashRoyale/wiki/Marisa)
+* [Reimu](https://github.com/james7132/GensoSmashRoyale/wiki/Reimu)
+* [Marisa](https://github.com/james7132/GensoSmashRoyale/wiki/Marisa)
+* [Remilia](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia)
+* [Wriggle](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle)
 
 Design Ideas
 ------------
