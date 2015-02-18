@@ -1,5 +1,3 @@
-Stages
----------
 |Stage|Type|Homestage of|
 |:--|:--|:--|
 |Hakurei Shrine|Landscape, Platforms|Hakurei Reimu|
