@@ -1,7 +1,7 @@
 * Power: S
 * Speed: D
 * Jump: D
-* Weight: Heavyweight
+* Weight: Super Heavyweight
 
 Icon: Sake Dish
 
