@@ -42,3 +42,4 @@ New Super Marisa Land
 
 Twilight City (Uwabami Breakers)
 * **Home turf of:** _NONE_
+** Do we really need this as an idea if we aren't including whats-her-face who belonged here? --~~~~
