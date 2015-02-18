@@ -8,4 +8,4 @@
 |Burning Core|3D Modeling|
 |Babbe|Music|
 |Angry Cow|General Programming|
-|lasthchicken|2D Art|
+|TheLastChicken|2D Art|
