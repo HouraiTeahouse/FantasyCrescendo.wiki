@@ -22,7 +22,7 @@ Possible Additional Characters
 ---------
 |Character|Weight Class|Playstyle|
 |:--|:--|:--|
-|Shameimaru Aya|Lightweight|
+|Shameimaru Aya|Mid-Lightweight|
 |Kamashirasawa Keine|Mid-Lightweight|
 |Cirno|Lightweight|
 |Hinanai Tenshi|Heavyweight|
