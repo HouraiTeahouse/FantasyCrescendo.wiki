@@ -11,7 +11,7 @@ Icon: Hakurouken and Roukanken
 **Side Special: 200 Yojana in 1 Slash**
 -Youmu performs a rushing slash that carries her a short distance. With Roukanken, this move is slightly stronger but has less distance. With Hakurouken, the move is weaker, but guarantees a greater distance.
 
-**Up Special: Crescent Moon Slash **
+**Up Special: Crescent Moon Slash**
 -Youmu performs a rising slash using her equipped sword that leaves an energy trail. With Roukanken, this move has less vertical movement. With Hakurouken, the move has amazing vertical movement but is weaker.
 
 **Down Special: Quick Draw**
