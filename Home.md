@@ -9,6 +9,7 @@ Characters
 * [Remilia Scarlet](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia)
 * [Wriggle Nightbug](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle)
 * [Kochiya Sanae](https://github.com/james7132/GensoSmashRoyale/wiki/Kochiya-Sanae)
+* [Kawashiro Nitori](https://github.com/james7132/GensoSmashRoyale/wiki/Kawashiro-Nitori)
 
 Design Ideas
 ------------
