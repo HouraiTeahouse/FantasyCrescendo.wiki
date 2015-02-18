@@ -8,6 +8,7 @@ Characters
 * [Kirisame Marisa](https://github.com/james7132/GensoSmashRoyale/wiki/Marisa)
 * [Remilia Scarlet](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia)
 * [Wriggle Nightbug](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle)
+* [Kochiya Sanae](https://github.com/james7132/GensoSmashRoyale/wiki/Kochiya-Sanae)
 
 Design Ideas
 ------------
