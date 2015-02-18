@@ -8,7 +8,7 @@ Yin Yang Orb
 Triple Star
 
 **Miko**: 
-???
+Wa (和)
 
 **Wriggle**: 
 Firefly
