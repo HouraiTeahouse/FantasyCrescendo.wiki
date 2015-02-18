@@ -22,12 +22,12 @@ Possible Additional Characters
 ---------
 |Character|Weight Class|Playstyle|
 |:--|:--|:--|
-|Shameimaru Aya|Mid-Lightweight|
+|[Shameimaru Aya] (https://github.com/james7132/GensoSmashRoyale/wiki/Shameimaru-Aya)|Mid-Lightweight|
 |Kamashirasawa Keine|Mid-Lightweight|
-|Cirno|Lightweight|
+|[Cirno] (https://github.com/james7132/GensoSmashRoyale/wiki/Cirno)|Lightweight|
 |Hinanai Tenshi|Heavyweight|
 |Reisen Udonge Inaba|Mid-Lightweight|
-|Hoshiguma Yuugi|Super-Heavyweight|
+|[Hoshiguma Yuugi] (https://github.com/james7132/GensoSmashRoyale/wiki/Hoshiguma-Yuugi)|Super-Heavyweight|
 
 Stages
 ---------
