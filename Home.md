@@ -8,11 +8,11 @@ Characters
 ---------
 |Character|Weight Class|Playstyle|
 |:--|:--|:--|
-|[Hakurei Reimu](https://github.com/james7132/GensoSmashRoyale/wiki/Reimu)|Midweight|
-|[Kirisame Marisa](https://github.com/james7132/GensoSmashRoyale/wiki/Marisa)|Midweight|
-|[Remilia Scarlet](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia)|Mid-Lightweight|
+|[Hakurei Reimu](https://github.com/james7132/GensoSmashRoyale/wiki/Hakurei-Reimu)|Midweight|
+|[Kirisame Marisa](https://github.com/james7132/GensoSmashRoyale/wiki/Kirisame-Marisa)|Midweight|
+|[Remilia Scarlet](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia-Scarlet)|Mid-Lightweight|
 |[Konpaku Youmu](https://github.com/james7132/GensoSmashRoyale/wiki/Konpaku-Youmu)|Mid-Lightweight|
-|[Wriggle Nightbug](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle)|Lightweight|
+|[Wriggle Nightbug](https://github.com/james7132/GensoSmashRoyale/wiki/Wriggle-Nightbug)|Lightweight|
 |[Kochiya Sanae](https://github.com/james7132/GensoSmashRoyale/wiki/Kochiya-Sanae)|Midweight|
 |[Kawashiro Nitori](https://github.com/james7132/GensoSmashRoyale/wiki/Kawashiro-Nitori)|Heavyweight|
 |[Reiuji Utsuho](https://github.com/james7132/GensoSmashRoyale/wiki/Reiuji-Utsuho)|Heavyweight|
