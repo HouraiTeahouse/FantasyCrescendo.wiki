@@ -24,3 +24,4 @@ Possible Additional Characters
 |Hinanai Tenshi|Heavyweight|
 |Reisen Udonge Inaba|Mid-Lightweight|
 |[Hoshiguma Yuugi] (https://github.com/james7132/GensoSmashRoyale/wiki/Hoshiguma-Yuugi)|Super-Heavyweight|
+|[Fujiwara no Mokou] (https://github.com/james7132/GensoSmashRoyale/wiki/Fujiwara-no-Mokou)|Heavyweight|Heavy melee character focused on punishing mistakes with high damage attacks. Has a regeneration mechanic.|
