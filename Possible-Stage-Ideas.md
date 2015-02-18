@@ -1,28 +1,44 @@
-*Hakurei Shrine
+Hakurei Shrine
 * **Home turf of:** _Hakurei Reimu_
 
-*Marisa's House
+Marisa's House
 * **Home turf of:** _Marisa Kirisame_
 
 *Clocktower (Scarlet Devil Mansion)
 * **Home turf of:** _Remilia Scarlet_
 
-*Misty Lake
-* Bamboo Forest
-* Hisoutensoku
-* Youkai Mountain
+Misty Lake
+* **Home turf of:** _NONE_
 
-* Genbu Ravine
+Bamboo Forest
+* **Home turf of:** _NONE_
+
+Hisoutensoku
+* **Home turf of:** _NONE_
+
+Youkai Mountain
+* **Home turf of:** _NONE_
+
+Genbu Ravine
 * **Home turf of:** _Kawashiro Nitori_
 
-* Makai
-* Blazing Hell Reactor
+Makai
+* **Home turf of:** _NONE_
+
+Blazing Hell Reactor
 * **Home turf of:** _Reiuji Utsuho_
 
-* Netherworld
+Netherworld
 * **Home turf of:** _Konpaku Youmu_
 
-* Bhava-Agra
-* Old Hakurei Shrine (PC-98)
-* New Super Marisa Land
-* Twilight City (Uwabami Breakers)
+Bhava-Agra
+* **Home turf of:** _NONE_
+
+Old Hakurei Shrine (PC-98)
+* **Home turf of:** _Hakurei Reimu_
+
+New Super Marisa Land
+* **Home turf of:** _NONE_
+
+Twilight City (Uwabami Breakers)
+* **Home turf of:** _NONE_
