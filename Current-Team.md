@@ -9,3 +9,4 @@
 |Babbe|Music|
 |Angry Cow|General Programming|
 |TheLastChicken|2D Art|
+|CyberDagger|3D Modeling/Mechanic Design|
