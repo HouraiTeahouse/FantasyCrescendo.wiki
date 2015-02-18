@@ -1,5 +1,7 @@
 Welcome to the GensoSmashRoyale wiki!
 
+Website: http://james7132.github.io/GensoSmashRoyale/
+
 [Current Team Members](https://github.com/james7132/GensoSmashRoyale/wiki/Current-Team)
 
 Characters
