@@ -1,8 +1,9 @@
 Welcome to the GensoSmashRoyale wiki!
 
-Website: http://james7132.github.io/GensoSmashRoyale/
-
+#Current Progress
 [Current Team Members](https://github.com/james7132/GensoSmashRoyale/wiki/Current-Team)
+Website: http://james7132.github.io/GensoSmashRoyale/
+[Music Tasklist](https://docs.google.com/spreadsheets/d/1RWPgcxZQ02JcBnOAaFiT22wtu16syfcDKuh0-obvK3k/edit#gid=0)
 
 #Design Ideas
 * [Characters](https://github.com/james7132/GensoSmashRoyale/wiki/Characters)  
