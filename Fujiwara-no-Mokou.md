@@ -5,7 +5,7 @@ Mokou is a heavyweight character, with a strong focus on melee and many attacks 
 * Power: A
 * Speed: D
 * Jump: C
-* Weight: Heavyweight
+* Defense: B
 
 **Walk Speed:** Medium
 
