@@ -1,7 +1,14 @@
-The files submitted to this project are best submitted in the following format:
+The files submitted to this project are best submitted in the following formats:
 
-* **Code** - Best in C#. Avoid using JavaScript or Boo for scripting.
-* **Background Music** - WAV or AIFF at lossless quality would be best.
-* **Sound Effects** - WAV or AIFF at lossless quality would be best.
-* **2D Sprites** - PNG would be best. If created from a vector file, submit that as an SVG.
-* **3D Models and Animation** - FBX ONLY.
+|Asset Type|Best|Avoid|Storage Location|Storage Folder|Notes|
+|:--|:--|:--|:--|:--|:--|
+|Code|C#|JavaScript/Boo|Github Repo|Assets/Scripts|
+|Background Music|WAV/AIFF|MP3/OGG|Dropbox Assets Folder|Assets/BGM|Lossless if possible
+|Sound Effects|WAV/AIFF|MP3/OGG|Dropbox Assets Folder|Assets/SFX|Lossless if possible
+|2D Sprites|PNG|Lossless formats|Dropbox Assets Folder|Assets/Sprites|If generated from vector graphics, include SVG conversion|
+|UI Images|PNG|Lossless formats|Dropbox Assets Folder|Assets/UI|If generated from vector graphics, include SVG conversion|
+|3D Character Models|**FBX ONLY**|**EVERYTHING NOT FBX**|Dropbox Assets Folder|Assets/Models/Characters|**FBX ONLY**|
+|3D Character Animations|**FBX ONLY**|**EVERYTHING NOT FBX**|Dropbox Assets Folder|Assets/Models/Characters|**FBX ONLY**|
+|3D Object Models|**FBX ONLY**|**EVERYTHING NOT FBX**|Dropbox Assets Folder|Assets/Models/Misc|**FBX ONLY**|
+|Stage Background Terrain|[Unity Terrain Assets](http://docs.unity3d.com/Manual/script-Terrain.html)|Any external model|Drobpox Assets Folder|Assets/Stages/Background Terrain|
+|Stages|[Unity Scenes](http://docs.unity3d.com/Manual/CreatingScenes.html)||Github Repo|Assets/Stages/Scenes|
