@@ -2,7 +2,7 @@ Confirmed Characters
 ---------
 |Character|Weight Class|Playstyle|
 |:--|:--|:--|
-|[Hakurei Reimu](https://github.com/james7132/GensoSmashRoyale/wiki/Hakurei-Reimu)|Midweight|
+|[Hakurei Reimu](https://github.com/james7132/GensoSmashRoyale/wiki/Hakurei-Reimu)|Midweight|Defensively-oriented middleweight with good zoning capabilities and aerial mobility, but low damage.
 |[Kirisame Marisa](https://github.com/james7132/GensoSmashRoyale/wiki/Kirisame-Marisa)|Midweight|
 |[Remilia Scarlet](https://github.com/james7132/GensoSmashRoyale/wiki/Remilia-Scarlet)|Mid-Lightweight|
 |[Konpaku Youmu](https://github.com/james7132/GensoSmashRoyale/wiki/Konpaku-Youmu)|Mid-Lightweight|
