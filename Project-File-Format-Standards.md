@@ -10,5 +10,5 @@ The files submitted to this project are best submitted in the following formats:
 |3D Character Models|**FBX ONLY**|**EVERYTHING NOT FBX**|Assets Repo|Assets/Models/Characters|**FBX ONLY**|
 |3D Character Animations|**FBX ONLY**|**EVERYTHING NOT FBX**|Assets Repo|Assets/Models/Characters|**FBX ONLY**|
 |3D Object Models|**FBX ONLY**|**EVERYTHING NOT FBX**|Assets Repo|Assets/Models/Misc|**FBX ONLY**|
-|Stage Background Terrain|[Unity Terrain Assets](http://docs.unity3d.com/Manual/script-Terrain.html)|Any external model|Drobpox Assets Folder|Assets/Stages/Background Terrain|
+|Stage Background Terrain|[Unity Terrain Assets](http://docs.unity3d.com/Manual/script-Terrain.html)|Any external model|Assets Repo|Assets/Stages/Background Terrain|
 |Stages|[Unity Scenes](http://docs.unity3d.com/Manual/CreatingScenes.html)||Main Repo|Assets/Stages/Scenes|
