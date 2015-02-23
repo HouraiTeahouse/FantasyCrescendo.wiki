@@ -8,10 +8,20 @@ There is a reasoning for this: Git does not do a good job of tracking changes in
 
 #Setting up the Project
 
-As usual, clone the repository. Then go to this [dropbox folder](https://www.dropbox.com/sh/hejryve4qeqcyz1/AABkeoibnJU45UeE5ScpFwoTa?dl=0), download it (as a zip or however you will), and copy the contents into the Assets folder.
+As usual, clone the repository. This will pull only the code and the Unity generated assets. To get the rest of the Assets run the following commands in the command line, while in the repository:
+
+    git submodule init
+    git submodule update
+
+If you are using a GUI based git client, then you might need to look into either using git from the command line, or find a way to deal with submodules in your git client.
 
 #Keeping up to date with the Project
 
-Each time you pull from the repository new code, copy any new files (or the entire folder) in.
+If changes were made to the Assets repostitory, you will need to push those changes BEFORE you commit to the main repository. Typical command structure looks like this:
 
-When committing, please note if you updated the assets folder or not, and copy the Non-Git folder from Assets into the Dropbox folder.
+    git submodule foreach git add --all
+    git submodule foreach git commit
+    git submodule foreach git push
+    git add --all
+    git commit
+    git push
