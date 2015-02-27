@@ -4,6 +4,7 @@
 * Black Butterfly
 * Modified smash ball
 * "東方" included somewhere with a badass font
+*幻想少女交戦
 
 #####Butterfly
 ######Plain  
