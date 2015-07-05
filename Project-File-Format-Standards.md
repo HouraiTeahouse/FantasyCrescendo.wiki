@@ -3,7 +3,7 @@ The files submitted to this project are best submitted in the following formats:
 |Asset Type|Best|Avoid|Storage Location|Storage Folder|Notes|
 |:--|:--|:--|:--|:--|:--|
 |Code|C#|JavaScript/Boo|Main Repo|Assets/Scripts|
-|Background Music|WAV/AIFF|MP3/OGG|Assets Repo|Assets/BGM|Lossless if possible
+|Background Music|MP3/OGG|Everything else|Assets Repo|Assets/BGM|Highest quality possible
 |Sound Effects|WAV/AIFF|MP3/OGG|Assets Repo|Assets/SFX|Lossless if possible
 |2D Sprites|PNG|Lossy formats|Assets Repo|Assets/Sprites|If generated from vector graphics, include SVG conversion|
 |UI Images|PNG|Lossy formats|Assets Repo|Assets/UI|If generated from vector graphics, include SVG conversion|
