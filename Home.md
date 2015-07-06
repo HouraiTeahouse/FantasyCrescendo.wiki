@@ -1,11 +1,9 @@
 Welcome to the GensoSmashRoyale (幻想少女交戦) wiki!
 
-#Development Protocol
+###Development Protocol
+####General
+* [[File Format Standards]]
 
-Follow these protocols! Things will get REALLY hairy if they are not followed!
-
-* [Project File Management](https://github.com/james7132/GensoSmashRoyale/wiki/Project-File-Management)
-* [File Format Standards](https://github.com/james7132/GensoSmashRoyale/wiki/Project-File-Format-Standards)
 
 #Current Progress
 [Current Team Members](https://github.com/james7132/GensoSmashRoyale/wiki/Current-Team)  
