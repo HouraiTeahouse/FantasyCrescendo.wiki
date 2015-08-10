@@ -10,4 +10,5 @@ Below are a list of currently available modifiers, and their conditions and effe
 |:--|:--|:--|:--|:--|
 |Base Damage|2,147,483,647|The base damage for any damage dealt|Always active|
 |Default Priority|0|N/A|N/A|
+|Stale Move Negation|-1,000,000,000|Lowers damage for any attack that has been repeated multiple times|Always Active|
 |Invincibility|-2,147,483,648|Nullifies all damage. Damage always becomes 0 when active.|Various|
