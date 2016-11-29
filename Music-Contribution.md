@@ -1,0 +1,1 @@
+TODO(pigdevil2010): Detail music contribution guidelines
